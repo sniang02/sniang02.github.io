@@ -7,12 +7,19 @@ nav: true
 nav_order: 6
 ---
 
-From 2023 to 2026, I taught in the Data Science department (BUT Science des données) of the IUT Nice Côte d'Azur, on the Sophia Antipolis campus, where I was in charge of the two courses below.
-
-## Probability 1 (Probabilités 1)
-
-First-year course (BUT 1, R1.05), 30 hours, nationally defined syllabus. It introduces the foundations of probability theory for data science students.
-
-## Conducting a Statistical Study in an Application Domain (Mener une étude statistique dans un domaine d'application)
-
-Third-year project course (BUT 3, SAÉ 5.EMS.01). Students carry out a complete statistical study on a real application problem, from data collection to the communication of results.
+<div class="row row-cols-1 row-cols-md-2">
+{% assign courses = site.teachings | sort: "importance" %}
+{% for course in courses %}
+  <div class="col mb-4">
+    <a href="{{ course.url | relative_url }}">
+      <div class="card hoverable h-100">
+        <div class="card-body">
+          <h3 class="card-title">{{ course.title }}</h3>
+          <p class="card-text">{{ course.description }}</p>
+          <p class="card-text"><small>{{ course.semester }} {{ course.year }}</small></p>
+        </div>
+      </div>
+    </a>
+  </div>
+{% endfor %}
+</div>
