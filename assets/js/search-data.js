@@ -30,6 +30,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-teaching",
+          title: "teaching",
+          description: "Courses taught in the Data Science department of IUT Nice Côte d&#39;Azur (2023-2026).",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/teaching/";
+          },
         },{id: "post-the-complete-mathematical-background-for-artificial-intelligence",
         
           title: "The Complete Mathematical Background for Artificial Intelligence",
