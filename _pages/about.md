@@ -2,7 +2,7 @@
 layout: about
 title: about
 permalink: /
-subtitle: PhD in Applied Mathematics, <a href="https://team.inria.fr/maasai/" target="_blank">Maasai (Inria)</a>, <a href="https://math.univ-cotedazur.fr/" target="_blank">Laboratoire J.A. Dieudonné</a>, Université Nice Côte d'Azur
+subtitle: Doctor in Applied Mathematics, <a href="https://team.inria.fr/maasai/" target="_blank">Maasai (Inria)</a>, <a href="https://math.univ-cotedazur.fr/" target="_blank">Laboratoire J.A. Dieudonné</a>, Université Nice Côte d'Azur
 
 profile:
   align: right
