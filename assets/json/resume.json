@@ -1,16 +1,16 @@
 {
   "basics": {
-    "name": "Seydina Oryvduhbvrusmane NIANG",
-    "label": "PhD Student in Applied Mathematics",
+    "name": "Seydina Ousmane NIANG",
+    "label": "Postdoctoral Researcher in Machine Learning",
     "image": "",
     "email": "ousmaneniangprs@gmail.com",
     "phone": "+33 7 86 68 29 77",
     "url": "https://sniang02.github.io",
-    "summary": "PhD student in applied mathematics at Université Côte d'Azur, specialising in deep probabilistic graphical models for the joint analysis of networks and continuous data. Member of the INRIA MAASAI team.",
+    "summary": "Postdoctoral researcher at Inria Rennes (LACODAM team). PhD in applied mathematics from Université Côte d'Azur (defended in 2026), specialising in deep probabilistic graphical models and variational inference for the analysis of networks.",
     "location": {
-      "city": "Nice",
+      "city": "Rennes",
       "countryCode": "FR",
-      "region": "Provence-Alpes-Côte d'Azur"
+      "region": "Bretagne"
     },
     "profiles": [
       {
@@ -34,10 +34,10 @@
       "area": "Applied Mathematics",
       "studyType": "PhD",
       "startDate": "2023-10-01",
-      "endDate": "",
+      "endDate": "2026-10-02",
       "score": "",
       "courses": [
-        "Deep generative models for the joint analysis of networks and continuous data",
+        "Thesis: Deep Generative Models and Inference Methods for Network Analysis",
         "Supervisors: Prof. Charles Bouveyron, Dr. Marco Corneli, Prof. Pierre Latouche"
       ]
     },
@@ -45,7 +45,7 @@
       "institution": "École Polytechnique / Université Paris-Saclay",
       "location": "Paris, France",
       "url": "https://www.universite-paris-saclay.fr/",
-      "area": "Mathematics and computer sciences – Artificial Intelligence",
+      "area": "Mathematics and Computer Science, Artificial Intelligence",
       "studyType": "M2 (Master 2)",
       "startDate": "2022-09-01",
       "endDate": "2023-06-30",
@@ -61,7 +61,7 @@
       ]
     },
     {
-      "institution": "Université Paris-Saclay / ENSTA PARIS",
+      "institution": "Université Paris-Saclay / ENSTA Paris",
       "location": "Paris, France",
       "url": "https://www.universite-paris-saclay.fr/",
       "area": "Applied Mathematics",
@@ -84,7 +84,7 @@
       "location": "Paris, France",
       "url": "https://www.universite-paris-saclay.fr/",
       "area": "Pure Mathematics",
-      "studyType": "DU Magistère",
+      "studyType": "Bachelor's degree (Magistère programme)",
       "startDate": "2020-09-01",
       "endDate": "2021-06-30",
       "score": "",
@@ -100,9 +100,9 @@
       "location": "Paris, France",
       "url": "https://www.universite-paris-saclay.fr/",
       "area": "Mathematics and Computer Science (Double Bachelor)",
-      "studyType": "Double bachelors",
-      "startDate": "2020-09-01",
-      "endDate": "2021-06-30",
+      "studyType": "Double Bachelor (first two years)",
+      "startDate": "2018-09-01",
+      "endDate": "2020-06-30",
       "score": "",
       "courses": [
         "Mathematics",
@@ -113,21 +113,33 @@
 
   "work": [
     {
-      "name": "INRIA – Équipe MAASAI / Laboratoire J.A. Dieudonné",
+      "name": "Inria Rennes, LACODAM team",
+      "position": "Postdoctoral Researcher",
+      "url": "https://www.irisa.fr/lacodam",
+      "startDate": "2026-11-02",
+      "endDate": "",
+      "summary": "Neural network embeddings of timed automata, supervised by Christine Largouët.",
+      "highlights": [
+        "Passive learning of timed automata from event logs",
+        "Deep learning for the representation of timed automata"
+      ]
+    },
+    {
+      "name": "Inria, MAASAI team / Laboratoire J.A. Dieudonné",
       "position": "PhD Researcher",
       "url": "https://team.inria.fr/maasai/",
-      "startDate": "2023-11-01",
-      "endDate": "",
+      "startDate": "2023-10-01",
+      "endDate": "2026-10-02",
       "summary": "Deep generative models for the joint analysis of networks and continuous data.",
       "highlights": [
         "Deep latent variable models for network analysis",
         "Variational inference and graph neural networks",
-        "Collaboration with INRIA MAASAI team"
+        "Three first-author contributions: Deep-LPBM for multi-graphs, Deep-ZLPBM for valued and directed networks, and scalable graphon learning"
       ]
     },
     {
-      "name": "Laboratoire de Mathématiques d'Orsay (LMO)",
-      "position": "Research Intern – Deep Learning: Neural Differential Equations",
+      "name": "Institut de Mathématiques d'Orsay (IMO)",
+      "position": "Research Intern, Deep Learning: Neural Differential Equations",
       "url": "https://www.imo.universite-paris-saclay.fr/",
       "startDate": "2022-05-01",
       "endDate": "2022-09-30",
@@ -154,18 +166,18 @@
 
   "teaching": [
     {
-      "name": "IUT STID – Université Côte d'Azur",
-      "position": "Chargé de cours – Probabilités 1",
+      "name": "IUT Nice Côte d'Azur, Data Science department (BUT Science des données)",
+      "position": "Course Instructor, Probability 1",
       "startDate": "2023-11-01",
-      "endDate": "",
-      "summary": "Responsable du cours de Probabilités 1 en BUT1 (1ère année de Bachelor Universitaire de Technologie), département Statistique et Informatique Décisionnelle (STID)."
+      "endDate": "2026-06-30",
+      "summary": "Course leader for Probability 1 in the first year of the BUT (Bachelor Universitaire de Technologie)."
     },
     {
-      "name": "IUT STID – Université Côte d'Azur",
-      "position": "Chargé de cours – Mener des études statistiques",
+      "name": "IUT Nice Côte d'Azur, Data Science department (BUT Science des données)",
+      "position": "Course Instructor, Conducting a Statistical Study in an Application Domain",
       "startDate": "2023-11-01",
-      "endDate": "",
-      "summary": "Responsable du cours 'Mener des études statistiques' en BUT3 (3ème année de Bachelor Universitaire de Technologie), département Statistique et Informatique Décisionnelle (STID)."
+      "endDate": "2026-06-30",
+      "summary": "Course leader for the third-year project course on conducting statistical studies (SAÉ 5.EMS.01)."
     }
   ],
 
@@ -215,12 +227,12 @@
 
   "publications": [
     {
-  "name": "Large-Scale Graphon Learning with Topology-Aware Stochastic Optimization",
-  "publisher": "Preprint (HAL)",
-  "releaseDate": "2026",
-  "url": "https://hal.science/hal-05618161",
-  "summary": "Scalable variational graph autoencoder (SGVAE) for large-scale network analysis using topology-aware stochastic optimization and neural implicit decoder."
-   },
+      "name": "Large-Scale Graphon Learning with Topology-Aware Stochastic Optimization",
+      "publisher": "Preprint (HAL)",
+      "releaseDate": "2026",
+      "url": "https://hal.science/hal-05618161",
+      "summary": "Scalable variational graph autoencoder (SGVAE) for large-scale network analysis using topology-aware stochastic optimization and a neural implicit decoder."
+    },
     {
       "name": "The Deep Latent Position Block Model for the Clustering of Nodes in Multi-Graphs",
       "publisher": "Journal of Classification",
@@ -230,8 +242,8 @@
     },
     {
       "name": "The Deep Zero-Inflated Latent Position Block Model for the Clustering of Nodes in Graphs",
-      "publisher": "JDS 2025",
-      "releaseDate": "2025",
+      "publisher": "Statistical Analysis and Data Mining",
+      "releaseDate": "2026",
       "url": "https://hal.science/hal-04947021",
       "summary": "Deep generative model for node clustering in sparse networks with zero-inflated structure."
     },
@@ -244,7 +256,7 @@
     },
     {
       "name": "Conditional Denoising Diffusion Probabilistic Models for the Clustering of Images",
-      "publisher": "JDS 2024 – 55e Journées de Statistiques de la SFdS",
+      "publisher": "JDS 2024, 55e Journées de Statistique de la SFdS",
       "releaseDate": "2024",
       "url": "https://hal.science/hal-04909772",
       "summary": "Conditional DDPM extension for image clustering via a variational EM algorithm."
