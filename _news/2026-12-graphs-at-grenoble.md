@@ -5,4 +5,4 @@ inline: true
 related_posts: false
 ---
 
-Invited talk at the **Graphs at Grenoble** workshop, Grenoble, France: _[TITRE DE TON EXPOSÉ]_.
+Invited talk at the **Graphs at Grenoble** workshop, Grenoble, France
